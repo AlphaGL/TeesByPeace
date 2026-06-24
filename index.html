@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TeesByPeace — Wholesale Footwear & Apparel, Lagos</title>
+<meta name="description" content="Nigeria's go-to wholesale plug for slides, sneakers and tees. Buy by the pair or by the carton — order direct on WhatsApp." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ░░ CINEMATIC INTRO CURTAIN ░░ -->
+<div class="curtain" id="curtain" aria-hidden="true">
+  <span class="curtain__mark">T<span class="curtain__heart">♥</span>P</span>
+</div>
+
+<!-- ░░ NAV ░░ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="brand">
+      <span class="brand__mark">T<span class="brand__heart">♥</span>P</span>
+      <span class="brand__name">TeesByPeace</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#film">Showcase</a>
+      <a href="#tiers">Pricing</a>
+      <a href="#reels">In Stock</a>
+      <a href="#why">Why Us</a>
+      <a href="#order" class="nav__cta">Order Now</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ░░ HERO (cinematic) ░░ -->
+<section class="hero" id="top">
+  <div class="hero__stage" aria-hidden="true">
+    <!-- poster image gives the cinematic look immediately; video takes over when present -->
+    <div class="hero__media kenburns" style="background-image:url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=1900&amp;q=80')"></div>
+    <video class="hero__video" muted loop playsinline preload="none"
+           poster="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=1900&amp;q=80"
+           data-src="videos/hero.mp4"></video>
+    <div class="hero__scrim"></div>
+    <div class="hero__grain"></div>
+  </div>
+
+  <div class="hero__inner">
+    <p class="eyebrow reveal">Lagos • Nationwide Delivery • Verified Plug</p>
+    <h1 class="hero__title">
+      <span class="line reveal">THE WHOLESALE</span>
+      <span class="line reveal">PLUG FOR <span class="hl">SLIDES,</span></span>
+      <span class="line reveal"><span class="hl">SNEAKERS</span> &amp; TEES</span>
+    </h1>
+    <p class="hero__sub reveal">
+      One pair or a full carton — same quality, real prices, no long talk.
+      Watch the drop, then order straight from WhatsApp.
+    </p>
+    <div class="hero__actions reveal">
+      <a href="#order" class="btn btn--gold">Order on WhatsApp</a>
+      <a href="#film" class="btn btn--ghost">Watch the showcase ↓</a>
+    </div>
+
+    <div class="hero__stats reveal">
+      <div class="stat">
+        <span class="stat__num" data-count="42">0</span><span class="stat__suffix">K+</span>
+        <span class="stat__label">customers on IG</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="200">0</span><span class="stat__suffix">+</span>
+        <span class="stat__label">verified reviews</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="60">0</span>
+        <span class="stat__label">pairs per carton</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#film" class="hero__scroll" aria-label="Scroll to showcase">
+    <span class="hero__scroll-line"></span>
+    <span class="hero__scroll-txt">Scroll</span>
+  </a>
+</section>
+
+<!-- ░░ MARQUEE ░░ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>WHOLESALE PRICES</span><span class="dot">♥</span>
+    <span>BUY BY THE CARTON</span><span class="dot">♥</span>
+    <span>NATIONWIDE DELIVERY</span><span class="dot">♥</span>
+    <span>VERIFIED PLUG</span><span class="dot">♥</span>
+    <span>WHOLESALE PRICES</span><span class="dot">♥</span>
+    <span>BUY BY THE CARTON</span><span class="dot">♥</span>
+    <span>NATIONWIDE DELIVERY</span><span class="dot">♥</span>
+    <span>VERIFIED PLUG</span><span class="dot">♥</span>
+  </div>
+</div>
+
+<!-- ░░ FILM / SHOWCASE CAROUSEL (signature, cinematic) ░░ -->
+<section class="film" id="film" aria-label="Product showcase">
+  <div class="film__rail">
+
+    <article class="film__slide is-active"
+      data-poster="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=1900&amp;q=80"
+      data-video="videos/show-1.mp4">
+      <div class="film__overlay"></div>
+      <div class="film__caption">
+        <span class="film__kicker">Fresh · Tees</span>
+        <h3 class="film__title">Premium Tees</h3>
+        <p class="film__line">Mix sizes &amp; colours on every bundle — cheaper by the carton.</p>
+        <a href="#order" class="btn btn--gold">Order this</a>
+      </div>
+    </article>
+
+    <article class="film__slide"
+      data-poster="https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&amp;fit=crop&amp;w=1900&amp;q=80"
+      data-video="videos/show-2.mp4">
+      <div class="film__overlay"></div>
+      <div class="film__caption">
+        <span class="film__kicker">New in · Slides</span>
+        <h3 class="film__title">Everyday Slides</h3>
+        <p class="film__line">Comfort slides from ₦19,000 a pair — best rate by the carton.</p>
+        <a href="#order" class="btn btn--gold">Order this</a>
+      </div>
+    </article>
+
+    <article class="film__slide"
+      data-poster="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&amp;fit=crop&amp;w=1900&amp;q=80"
+      data-video="videos/show-3.mp4">
+      <div class="film__overlay"></div>
+      <div class="film__caption">
+        <span class="film__kicker">Trending · Bags</span>
+        <h3 class="film__title">Bags &amp; Accessories</h3>
+        <p class="film__line">Finish the fit — bags, belts and more that move fast.</p>
+        <a href="#order" class="btn btn--gold">Order this</a>
+      </div>
+    </article>
+
+    <article class="film__slide"
+      data-poster="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&amp;fit=crop&amp;w=1900&amp;q=80"
+      data-video="videos/show-4.mp4">
+      <div class="film__overlay"></div>
+      <div class="film__caption">
+        <span class="film__kicker">Top it off · Caps</span>
+        <h3 class="film__title">Caps &amp; Headwear</h3>
+        <p class="film__line">Clean caps resellers reorder again and again.</p>
+        <a href="#order" class="btn btn--gold">Order this</a>
+      </div>
+    </article>
+
+    <article class="film__slide"
+      data-poster="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&amp;fit=crop&amp;w=1900&amp;q=80"
+      data-video="videos/show-5.mp4">
+      <div class="film__overlay"></div>
+      <div class="film__caption">
+        <span class="film__kicker">Carton deal · Wholesale</span>
+        <h3 class="film__title">Stock Your Shop</h3>
+        <p class="film__line">Full cartons of mixed apparel — lowest per-piece price in Lagos.</p>
+        <a href="#order" class="btn btn--gold">Get carton price</a>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- controls -->
+  <button class="film__nav film__nav--prev" aria-label="Previous">‹</button>
+  <button class="film__nav film__nav--next" aria-label="Next">›</button>
+
+  <div class="film__hud">
+    <span class="film__count"><b id="filmIndex">01</b> / <span id="filmTotal">05</span></span>
+    <div class="film__dots" id="filmDots"></div>
+  </div>
+  <div class="film__progress"><span class="film__bar" id="filmBar"></span></div>
+</section>
+
+<!-- ░░ TIERS (signature) ░░ -->
+<section class="tiers" id="tiers">
+  <div class="section-head">
+    <span class="section-head__tag">How buying works</span>
+    <h2 class="section-head__title">Pick your quantity.<br />The more you buy, the less you pay.</h2>
+    <p class="section-head__note">
+      Prices shown are sample wholesale rates. Confirm live pricing on WhatsApp —
+      stock and rates move fast.
+    </p>
+  </div>
+
+  <div class="tier-grid">
+    <article class="tier">
+      <span class="tier__rank">Single</span>
+      <h3 class="tier__qty">1 Pair</h3>
+      <p class="tier__price">₦19,000<span>/ pair</span></p>
+      <ul class="tier__list">
+        <li>Try the quality first</li>
+        <li>Perfect for personal use</li>
+        <li>Same-day dispatch in Lagos</li>
+      </ul>
+      <a href="#order" class="tier__cta">Order one →</a>
+    </article>
+
+    <article class="tier tier--featured">
+      <span class="tier__rank">Most popular</span>
+      <h3 class="tier__qty">10 Pairs</h3>
+      <p class="tier__price">₦180,000<span>/ ₦18,000 a pair</span></p>
+      <ul class="tier__list">
+        <li>Resellers' favourite bundle</li>
+        <li>Save ₦1,000 on every pair</li>
+        <li>Mix sizes &amp; colours</li>
+      </ul>
+      <a href="#order" class="tier__cta tier__cta--gold">Order a bundle →</a>
+    </article>
+
+    <article class="tier">
+      <span class="tier__rank">Best value</span>
+      <h3 class="tier__qty">60 Pairs <small>· 1 carton</small></h3>
+      <p class="tier__price">Best rate<span>ask for carton price</span></p>
+      <ul class="tier__list">
+        <li>Full carton, lowest per-pair cost</li>
+        <li>For shops &amp; serious resellers</li>
+        <li>Nationwide delivery arranged</li>
+      </ul>
+      <a href="#order" class="tier__cta">Get carton price →</a>
+    </article>
+  </div>
+</section>
+
+<!-- ░░ REELS ░░ -->
+<section class="reels" id="reels">
+  <div class="section-head section-head--light">
+    <span class="section-head__tag">Straight from the gram</span>
+    <h2 class="section-head__title">See what's moving right now</h2>
+    <p class="section-head__note">
+      Real stock, real customers — pulled live from our Instagram. Tap any clip to play.
+    </p>
+  </div>
+
+  <div class="reel-grid">
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DNUBbBINeNw/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/C-Dq8HHNu14/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DZwo90rtE3J/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DZwo4djNRzP/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DZwoBtttgR1/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DZsX2xvNqq-/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DYwiXJ2tNM3/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DYwhAcgtQJR/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DYg1YS2NjBt/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DYZF7R2tM7s/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DXW-2Dejf3u/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+  </div>
+
+  <div class="reels__follow">
+    <a href="https://www.instagram.com/teesbypeace/" target="_blank" rel="noopener" class="btn btn--dark">Follow @teesbypeace on Instagram</a>
+  </div>
+</section>
+
+<!-- ░░ WHY ░░ -->
+<section class="why" id="why">
+  <div class="section-head">
+    <span class="section-head__tag">Why buy from us</span>
+    <h2 class="section-head__title">The plug people actually trust</h2>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <span class="why-card__icon">✓</span>
+      <h3>Verified &amp; reviewed</h3>
+      <p>200+ public reviews and 42,000+ followers who buy again and again. No mystery sellers here.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-card__icon">₦</span>
+      <h3>True wholesale rates</h3>
+      <p>The more pairs you take, the lower the price drops. Resellers earn clean margins on every carton.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-card__icon">⤓</span>
+      <h3>Nationwide delivery</h3>
+      <p>Lagos, Ibadan, Abuja, Port Harcourt and beyond. We arrange dispatch wherever you're buying from.</p>
+    </div>
+    <div class="why-card">
+      <span class="why-card__icon">⚡</span>
+      <h3>Order in seconds</h3>
+      <p>No long forms. Message us on WhatsApp, confirm your size and quantity, done. Stock leaves fast.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ ORDER / CTA ░░ -->
+<section class="order" id="order">
+  <div class="order__bg kenburns" aria-hidden="true"
+       style="background-image:url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&amp;fit=crop&amp;w=1900&amp;q=80')"></div>
+  <div class="order__inner">
+    <p class="eyebrow eyebrow--gold">Ready when you are</p>
+    <h2 class="order__title">Tell us your size &amp; quantity —<br />we'll sort the rest.</h2>
+    <p class="order__sub">Message us on WhatsApp for live prices, carton rates and delivery to your city.</p>
+    <div class="order__actions">
+      <a href="https://wa.me/2348000000000?text=Hi%20TeesByPeace%2C%20I%20saw%20your%20site%20and%20I'd%20like%20to%20order." target="_blank" rel="noopener" class="btn btn--gold btn--lg">Chat on WhatsApp</a>
+      <a href="https://www.instagram.com/teesbypeace/" target="_blank" rel="noopener" class="btn btn--ghost btn--lg">DM on Instagram</a>
+    </div>
+    <p class="order__note">Replace the WhatsApp number in the code with the real business line before going live.</p>
+  </div>
+</section>
+
+<!-- ░░ FOOTER ░░ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="brand__mark">T<span class="brand__heart">♥</span>P</span>
+      <p>Wholesale footwear &amp; apparel. Lagos, Nigeria.</p>
+    </div>
+    <nav class="footer__nav">
+      <a href="#film">Showcase</a>
+      <a href="#tiers">Pricing</a>
+      <a href="#reels">In Stock</a>
+      <a href="#why">Why Us</a>
+      <a href="#order">Order</a>
+    </nav>
+  </div>
+  <p class="footer__fine">© <span id="year"></span> TeesByPeace. All rights reserved.</p>
+</footer>
+
+<!-- floating whatsapp -->
+<a href="https://wa.me/2348000000000?text=Hi%20TeesByPeace%2C%20I'd%20like%20to%20order." class="wa-float" target="_blank" rel="noopener" aria-label="Order on WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.519 5.26l-.999 3.648 3.97-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+<script async src="https://www.instagram.com/embed.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
